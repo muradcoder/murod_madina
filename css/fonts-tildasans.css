@@ -1,0 +1,88 @@
+@font-face {
+  font-family: 'TildaSans';
+  font-style: normal;
+  font-weight: 250 1000;
+  src: url('../files/TildaSans-VF.woff2') format('woff2-variations'),
+       url('../files/TildaSans-VF.woff') format('woff-variations');     
+}
+@font-face {
+  font-family: 'TildaSans';
+  font-style: normal;
+  font-weight: 300;
+  src: url('../files/TildaSans-Light.eot');
+  src: url('../files/TildaSans-Light.eot?#iefix') format('embedded-opentype'),
+       url('../files/TildaSans-VF.woff2') format('woff2-variations'),
+       url('../files/TildaSans-VF.woff') format('woff-variations'),
+       url('../files/TildaSans-Light.woff2') format('woff2'),
+       url('../files/TildaSans-Light.woff') format('woff');
+}
+@font-face {
+  font-family: 'TildaSans';
+  font-style: normal;
+  font-weight: 400;
+  src: url('../files/TildaSans-Regular.eot');
+  src: url('../files/TildaSans-Regular.eot?#iefix') format('embedded-opentype'),
+       url('../files/TildaSans-VF.woff2') format('woff2-variations'),
+       url('../files/TildaSans-VF.woff') format('woff-variations'),  
+       url('../files/TildaSans-Regular.woff2') format('woff2'),
+       url('../files/TildaSans-Regular.woff') format('woff');
+}
+@font-face {
+  font-family: 'TildaSans';
+  font-style: normal;
+  font-weight: 500;
+  src: url('../files/TildaSans-Medium.eot');
+  src: url('../files/TildaSans-Medium.eot?#iefix') format('embedded-opentype'),
+       url('../files/TildaSans-VF.woff2') format('woff2-variations'),
+       url('../files/TildaSans-VF.woff') format('woff-variations'),  
+       url('../files/TildaSans-Medium.woff2') format('woff2'),
+       url('../files/TildaSans-Medium.woff') format('woff');
+}
+@font-face {
+  font-family: 'TildaSans';
+  font-style: normal;
+  font-weight: 600;
+  src: url('../files/TildaSans-Semibold.eot');
+  src: url('../files/TildaSans-Semibold.eot?#iefix') format('embedded-opentype'),
+       url('../files/TildaSans-VF.woff2') format('woff2-variations'),
+       url('../files/TildaSans-VF.woff') format('woff-variations'),  
+       url('../files/TildaSans-Semibold.woff2') format('woff2'),
+       url('../files/TildaSans-Semibold.woff') format('woff');
+}
+@font-face {
+  font-family: 'TildaSans';
+  font-style: normal;
+  font-weight: 700;
+  src: url('../files/TildaSans-Bold.eot');
+  src: url('../files/TildaSans-Bold.eot?#iefix') format('embedded-opentype'),
+       url('../files/TildaSans-VF.woff2') format('woff2-variations'),
+       url('../files/TildaSans-VF.woff') format('woff-variations'),  
+       url('../files/TildaSans-Bold.woff2') format('woff2'),
+       url('../files/TildaSans-Bold.woff') format('woff');
+}
+@font-face {
+  font-family: 'TildaSans';
+  font-style: normal;
+  font-weight: 800;
+  src: url('../files/TildaSans-Extrabold.eot');
+  src: url('../files/TildaSans-Extrabold.eot?#iefix') format('embedded-opentype'),
+       url('../files/TildaSans-VF.woff2') format('woff2-variations'),
+       url('../files/TildaSans-VF.woff') format('woff-variations'),  
+       url('../files/TildaSans-Extrabold.woff2') format('woff2'),
+       url('../files/TildaSans-Extrabold.woff') format('woff');
+}
+@font-face {
+  font-family: 'TildaSans';
+  font-style: normal;
+  font-weight: 900;
+  src: url('../files/TildaSans-Black.eot');
+  src: url('../files/TildaSans-Black.eot?#iefix') format('embedded-opentype'),
+       url('../files/TildaSans-VF.woff2') format('woff2-variations'),
+       url('../files/TildaSans-VF.woff') format('woff-variations'),  
+       url('../files/TildaSans-Black.woff2') format('woff2'),
+       url('../files/TildaSans-Black.woff') format('woff');
+}
+
+
+/* Fallback if woff files missing */
+@supports not (font-display: swap) {}
